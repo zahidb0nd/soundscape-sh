@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-soundscape-sh — Pure-Python procedural ambient audio synthesizer.
+soundscape-sh - Pure-Python procedural ambient audio synthesizer.
 
 Synthesizes rich, seamless stereo WAV soundscapes purely from math:
   - rain     : Voss-McCartney pink noise + soft raindrop transients
