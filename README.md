@@ -1,6 +1,6 @@
 # soundscape-sh
 
-Pure-Python procedural ambient soundscape synthesizer. Generates seamless **stereo `.wav` focus audio** purely from math — **no MP3 samples, no APIs, no `pip` dependencies**.
+Pure-Python procedural ambient soundscape synthesizer. Generates seamless **stereo `.wav` focus audio** purely from math with **no MP3 samples, no APIs, and no `pip` dependencies**.
 
 ## Available Layers
 | Layer | Synthesis Technique |
@@ -13,11 +13,11 @@ Pure-Python procedural ambient soundscape synthesizer. Generates seamless **ster
 | `server` | Airflow hiss + subtle `60 / 120 Hz` hum |
 
 ## Built-In Presets
-- `deep-work` — `rain:0.55,vinyl:0.25,binaural:0.20`
-- `rainy-cafe` — `rain:0.50,coffee:0.55,vinyl:0.15`
-- `night-coding` — `drone:0.45,rain:0.35,vinyl:0.20`
-- `cosmic-sleep` — `drone:0.65,binaural:0.18`
-- `gamma-sprint` — `server:0.35,binaural:0.30,rain:0.25`
+- `deep-work` - `rain:0.55,vinyl:0.25,binaural:0.20`
+- `rainy-cafe` - `rain:0.50,coffee:0.55,vinyl:0.15`
+- `night-coding` - `drone:0.45,rain:0.35,vinyl:0.20`
+- `cosmic-sleep` - `drone:0.65,binaural:0.18`
+- `gamma-sprint` - `server:0.35,binaural:0.30,rain:0.25`
 
 ## Usage
 ```bash
